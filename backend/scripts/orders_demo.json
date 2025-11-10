@@ -1,0 +1,15 @@
+{
+  "orders": [
+    {"id":"O1","lat":12.982,"lon":77.595,"service_min":5,"demand":1},
+    {"id":"O2","lat":12.975,"lon":77.605,"service_min":5,"demand":1},
+    {"id":"O3","lat":12.965,"lon":77.60,"service_min":5,"demand":1}
+  ],
+  "vehicles": [
+    {"id":"V1","start_lat":12.9716,"start_lon":77.5946,"capacity":10}
+  ],
+  "constraints": {
+    "max_work_mins": 600,
+    "cost_per_km": 30,
+    "penalty_late_per_min": 5
+  }
+}
